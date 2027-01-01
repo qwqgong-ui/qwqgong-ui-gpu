@@ -1,0 +1,3 @@
+payload:
+  - 'DOMAIN-REGEX,^((stun6?-?[0-9]*)|(.+-)?live-tracker(-[0-9]+)?|tracker(-[0-9]+)?)\.chat\.bilibili\.com$'
+  - 'DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$'
